@@ -10,7 +10,7 @@ $ heroku run python manage.py migrate
 
  ```
 $ heroku pg:reset DATABASE
-$ heroku run python manage.py migrate --fake OlimpiColombiaSite zero
+$ heroku run python manage.py migrate --fake Django_Project_Name zero
 ```
 
 3. Create **user** and **password**
