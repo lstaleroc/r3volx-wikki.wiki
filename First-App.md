@@ -30,7 +30,7 @@ $ git remote add origin “git repo url”
 $ git pull origin master
 ```
 
- 6. Push changes to remote repository
+6. Push changes to remote repository
 
  ```
 $ git push origin master
