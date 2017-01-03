@@ -15,14 +15,14 @@
 - [[SSH connection]]
 
 ## Git
-- [[Settings]]
+- [[Git settings]]
 - [[First App]]
 - [[Branches]]
 - [[GPG Authentication]]
 - [[Configure SSH keys]]
 
 ## Heroku
-- [[Settings]]
+- [[Heroku settings]]
 - [[Installation and login]]
 - [[Deploy in heroku]]
 - [[Change remote app]]
