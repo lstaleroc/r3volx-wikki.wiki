@@ -31,5 +31,10 @@
 ## Jenkins - Selenium
 - [[Installing Xvfb plugin]]
 
+## macOS
+- [[Xcode terms]]
+- [[Environment variables]]
+- [[General]]
+
 ## Node.js - NPM
 - [[Instalación]]
