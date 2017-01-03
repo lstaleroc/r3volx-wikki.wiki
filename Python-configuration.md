@@ -1,6 +1,6 @@
 ## Python configuration
 
-1. Download Python [official link](https://www.python.org/download/)
+1. Download Python [Official link](https://www.python.org/download/)
 
 2. After the installation update **pip** (python package manager) and install
 default packages
