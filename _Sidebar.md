@@ -23,9 +23,13 @@
 
 ## Frameworks
 ### Play Framework
-- [[Play installation]]
-### Django
+- [[Play configuration]]
 
+### Django
+- [[Python configuration]]
+- [[Django configuration]]
+- [[General issues]]
+- [[Django - Postgres]]
 
 ## Heroku
 - [[Heroku settings]]
