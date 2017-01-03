@@ -39,7 +39,6 @@ $ git checkout branch_to_switch
 
  ```
 $ git branch -d branch_to_delete
-
 ```
 
 8. Delete remote branch
