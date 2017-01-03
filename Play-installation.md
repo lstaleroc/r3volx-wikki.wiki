@@ -2,7 +2,7 @@
 
 1. Download play framework - activator
 
- [official link](https://www.playframework.com/documentation/2.5.x/Installing)
+ [Official link](https://www.playframework.com/documentation/2.5.x/Installing)
 
 2. In Mac OSX, to add _activator_ to the local path, edit **.bash_profile** file
 
