@@ -1,9 +1,9 @@
 ## Branches
 
-1. Create new local branch
+1. Create new local **branch**
 
  ```
-$ git checkout -b 'branch'
+$ git checkout -b branch
 ```
 
 2. Check the status of the new branch
@@ -26,24 +26,24 @@ $ git commit -m 'comentario'
 5. Push changes to remote repository _(this will create the new branch)_
 
  ```
-$ git push origin 'branch'
+$ git push origin branch
 ```
 
 6. Switch between branches
  
  ```
-$ git checkout 'branch_to_switch'
+$ git checkout branch_to_switch
 ```
 
 7. Delete local branch
 
  ```
-$ git branch -d 'branch_to_delete'
+$ git branch -d branch_to_delete
 
 ```
 
 8. Delete remote branch
 
  ```
-$ git push origin --delete 'branch_to_delete'
+$ git push origin --delete branch_to_delete
 ```
