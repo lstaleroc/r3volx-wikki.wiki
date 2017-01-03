@@ -20,7 +20,7 @@ $ git add .
 4. Commit changes
 
  ```
-$ git commit -m “comentario”
+$ git commit -m 'comentario'
 ```
 
 5. Push changes to remote repository _(this will create the new branch)_
