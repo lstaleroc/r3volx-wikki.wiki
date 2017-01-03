@@ -22,8 +22,8 @@
 - [[Configure SSH keys]]
 
 ## Frameworks
- ## Play Framework
-  - [[Installation]]
+### Play Framework
+- [[Installation]]
 
 ## Heroku
 - [[Heroku settings]]
