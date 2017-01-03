@@ -21,6 +21,10 @@
 - [[GPG Authentication]]
 - [[Configure SSH keys]]
 
+## Frameworks
+ ## Play Framework
+  - [[Installation]]
+
 ## Heroku
 - [[Heroku settings]]
 - [[Installation and login]]
