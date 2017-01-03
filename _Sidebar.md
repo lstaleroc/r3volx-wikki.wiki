@@ -10,13 +10,19 @@
 - [[Access key]]
 
 ## EC2 - Selenium
-
 - [[Installing epll-release]]
 - [[Installing firefox]]
 - [[SSH connection]]
 
-## Jenkins - Selenium
+## Git
+- [[Settings]]
+- [[First App]]
+- [[Branches]]
+- [[GPG Authentication]]
+- [[Configure SSH keys]]
 
+
+## Jenkins - Selenium
 - [[Installing Xvfb plugin]]
 
 ## Node.js - NPM
