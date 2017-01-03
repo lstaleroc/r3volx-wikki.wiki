@@ -21,6 +21,12 @@
 - [[GPG Authentication]]
 - [[Configure SSH keys]]
 
+## Heroku
+- [[Settings]]
+- [[Installation and login]]
+- [[Deploy in heroku]]
+- [[Change remote app]]
+- [[Django]]
 
 ## Jenkins - Selenium
 - [[Installing Xvfb plugin]]
