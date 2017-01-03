@@ -1,6 +1,5 @@
-## Node.js - NPM
-- [[Instalación]]
-
+## Bash
+- [[Bash commands]]
 ## Bower
 - [[Instalación y configuración]]
 - [[Instalación, configuración ambiente local y descarga de dependencias]]
@@ -18,3 +17,6 @@
 ## Jenkins - Selenium
 
 - [[Installing Xvfb plugin]]
+
+## Node.js - NPM
+- [[Instalación]]
