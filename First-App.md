@@ -21,7 +21,7 @@ $ git commit -m 'initial commit’
 4. Add remote url repo to **origin**
 
  ```
-$ git remote add origin “git repo url”
+$ git remote add origin git_remote_url
 ```
 
 5. Pull from remote repository to synchronize local and remote
