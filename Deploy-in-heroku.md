@@ -35,7 +35,7 @@ $ heroku logs --tail
 $ heroku config:add VARIABLE=VALUE
 ```
 
-or
+ or
 
  ```
 $ heroku config:set VARIABLE=VALUE
