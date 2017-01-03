@@ -6,7 +6,7 @@
 $ gpg --list-key
 ```
 
-If there are existing keys you should see the following:
+ If there are existing keys you should see the following:
 
  ```
 pub 2048R/6AB3587A 2013-05-23
