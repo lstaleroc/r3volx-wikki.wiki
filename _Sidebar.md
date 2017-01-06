@@ -24,6 +24,7 @@
 ## Frameworks
 ### Play Framework
 - [[Play configuration]]
+- [[Server configuration]]
 
 ### Django
 - [[Python configuration]]
