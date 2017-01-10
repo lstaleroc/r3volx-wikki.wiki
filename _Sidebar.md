@@ -5,6 +5,9 @@
 - [[Instalación y configuración]]
 - [[Instalación, configuración ambiente local y descarga de dependencias]]
 
+## DataTables
+- [[Issues]]
+
 ## EC2
 - [[Instalación y configuración EC2]]
 - [[Access key]]
