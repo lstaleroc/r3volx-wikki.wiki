@@ -23,6 +23,7 @@
 - [[Branches]]
 - [[GPG Authentication]]
 - [[Configure SSH keys]]
+- [[Remote]]
 
 ## Frameworks
 ### Play Framework
