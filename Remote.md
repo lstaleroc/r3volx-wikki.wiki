@@ -5,4 +5,11 @@
  ```
 $ git remote -v
 ```
-2. 
+
+2. Change current remote
+
+ ```
+$ git remote set-url origin new_repo_url
+```
+
+
