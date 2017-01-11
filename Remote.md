@@ -1,5 +1,3 @@
-# Remote
-
 1. Check current remote
 
  ```
