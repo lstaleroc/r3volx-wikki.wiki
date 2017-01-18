@@ -53,3 +53,11 @@ $ git push origin --delete branch_to_delete
 $ git merge branch_to_merge
 ```
  _This will merge **branch_to_merge** into the current branch._
+
+10. Fetch a branch
+
+ ```
+$ git fetch
+```
+
+ _This will update the local repository with the new branches created in the remote_
