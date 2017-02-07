@@ -1,4 +1,4 @@
-# General Mysql
+### Server
 
 1. Mysql macOS path
 
