@@ -54,6 +54,7 @@
 ## Mysql
 - [[General Mysql]]
 - [[Reset password]]
+- [[Mysql queries]]
 
 ## Node.js - NPM
 - [[Instalación]]
