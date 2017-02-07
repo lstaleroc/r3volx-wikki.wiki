@@ -51,5 +51,9 @@
 - [[Environment variables]]
 - [[General]]
 
+## Mysql
+- [[General]]
+- [[Reset password]]
+
 ## Node.js - NPM
 - [[Instalación]]
