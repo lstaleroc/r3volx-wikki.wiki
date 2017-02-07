@@ -52,7 +52,7 @@
 - [[General]]
 
 ## Mysql
-- [[General mysql]]
+- [[General Mysql]]
 - [[Reset password]]
 
 ## Node.js - NPM
