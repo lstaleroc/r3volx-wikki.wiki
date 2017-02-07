@@ -6,20 +6,20 @@ $ sudo /usr/local/mysql/support-files/mysql.server stop
 ```
 
 2. Start mysql in safe mode - no password
- __(run in mysql path)__
+_(run in mysql path)_
  ```
 $ sudo ./mysqld_safe --skip-grant-tables &
 ```
 
 3. Connect to Mysql
- __(run in mysql path)__
+ _(run in mysql path)_
  ```
 $ ./mysql -uroot
 ```
 
 4. Set a new Mysql **root** password
 
-__Mysql version < 5.7__
+**Mysql version < 5.7**
 
  ```
  mysql> use mysql;
@@ -28,7 +28,7 @@ __Mysql version < 5.7__
  mysql> quit
 ```
 
- __Mysql version >= 5.7__
+ **Mysql version >= 5.7**
 
  ```
  mysql> use mysql;
@@ -50,7 +50,7 @@ $ sudo /usr/local/mysql/support-files/mysql.server start
 ```
 
 7. Log in to mysql 
- __(run in mysql path)__
+_(run in mysql path)_
  ```
 $ mysql -u root -p
 ```
