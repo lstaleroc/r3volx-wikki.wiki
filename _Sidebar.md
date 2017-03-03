@@ -1,3 +1,6 @@
+## Algorithms
+- [[Big-O notation]]
+
 ## Bash
 - [[Bash commands]]
 
