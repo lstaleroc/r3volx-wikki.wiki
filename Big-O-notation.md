@@ -3,14 +3,17 @@
 ![](https://i.stack.imgur.com/WcBRI.png)
 
 
-List implementations:
+### List implementations:
 
 ```
                       get  add  contains next remove(0) iterator.remove
 ArrayList             O(1) O(1) O(n)     O(1) O(n)      O(n)
 LinkedList            O(n) O(1) O(n)     O(1) O(1)      O(1)
 CopyOnWrite-ArrayList O(1) O(n) O(n)     O(1) O(n)      O(n)
-Set implementations:
+```
+
+### Set implementations:
+
 ```
                       add      contains next     notes
 HashSet               O(1)     O(1)     O(h/n)   h is the table capacity
@@ -19,8 +22,11 @@ CopyOnWriteArraySet   O(n)     O(n)     O(1)
 EnumSet               O(1)     O(1)     O(1) 
 TreeSet               O(log n) O(log n) O(log n)
 ConcurrentSkipListSet O(log n) O(log n) O(1)
-Map implementations:
+```
 
+### Map implementations:
+
+```
                       get      containsKey next     Notes
 HashMap               O(1)     O(1)        O(h/n)   h is the table capacity
 LinkedHashMap         O(1)     O(1)        O(1) 
@@ -29,8 +35,11 @@ EnumMap               O(1)     O(1)        O(1)
 TreeMap               O(log n) O(log n)    O(log n) 
 ConcurrentHashMap     O(1)     O(1)        O(h/n)   h is the table 
 ConcurrentSkipListMap O(log n) O(log n)    O(1)
-Queue implementations:
+```
 
+### Queue implementations:
+
+```
                       offer    peek poll     size
 PriorityQueue         O(log n) O(1) O(log n) O(1)
 ConcurrentLinkedQueue O(1)     O(1) O(1)     O(n)
@@ -41,3 +50,4 @@ DelayQueue            O(log n) O(1) O(log n) O(1)
 LinkedList            O(1)     O(1) O(1)     O(1)
 ArrayDeque            O(1)     O(1) O(1)     O(1)
 LinkedBlockingDeque   O(1)     O(1) O(1)     O(1)
+```
