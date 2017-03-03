@@ -3,16 +3,15 @@
 ![](https://i.stack.imgur.com/WcBRI.png)
 
 
-
-
 List implementations:
 
+```
                       get  add  contains next remove(0) iterator.remove
 ArrayList             O(1) O(1) O(n)     O(1) O(n)      O(n)
 LinkedList            O(n) O(1) O(n)     O(1) O(1)      O(1)
 CopyOnWrite-ArrayList O(1) O(n) O(n)     O(1) O(n)      O(n)
 Set implementations:
-
+```
                       add      contains next     notes
 HashSet               O(1)     O(1)     O(h/n)   h is the table capacity
 LinkedHashSet         O(1)     O(1)     O(1) 
