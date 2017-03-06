@@ -68,7 +68,7 @@ $ ssh -T newSSHKey
 11. Add to the project the new remote (ssh auth url)
 
  ```
-$ git remote set-url origin 'git@newSSHKey:githubPersonal/test-personal.git'
+$ git remote set-url origin 'git@newSSHKey:githubPersonal/repository.git'
 ```
 
 12. Now you are ready to push
