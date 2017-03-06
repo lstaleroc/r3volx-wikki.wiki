@@ -20,13 +20,13 @@ $ ssh-keygen -t rsa -C 'registered github email'
 $ pbcopy < ~/.ssh/id_rsa_newSSHKey.pub
 ```
 
-5. Add the key to your github account:
+4. Add the key to your github account:
   1. Go to your Account Settings.
   2. Click “SSH Keys” then “Add SSH key”.
   3. Paste your key into the “Key” field and add a relevant title.
   4. Click “Add key” then enter your Github password to confirm.   
 
-6. Edit config file in ~/.ssh/
+5. Edit config file in ~/.ssh/
 
  ```
 $ nano config
@@ -41,39 +41,39 @@ Host hostname
    IdentityFile ~/.ssh/id_rsa_newSSHKey
    ```
 
-7. Clear currently stored identities
+6. Clear currently stored identities
 
  ```
 $ ssh-add -D
 ```
 
-8. Add new key
+7. Add new key
 
  ```
 $ ssh-add id_rsa_newSSHKey
 ```
 
-9. Test to make sure new keys are stored
+8. Test to make sure new keys are stored
 
  ```
 $ ssh-add -l
 ```
 
-10. Test to make sure Github recognizes the keys _(**hostname** is the name you set to the host in the ssh config file)_
+9. Test to make sure Github recognizes the keys _(**hostname** is the name you set to the host in the ssh config file)_
  ```
 $ ssh -T hostname
 ```
   _"Hi **githubUsername**! You've successfully authenticated, but GitHub does not provide shell access."_
   
-11. Add to the project the new remote, ssh auth url _(**hostname** is the name you set to the host in the ssh config file)_
+10. Add to the project the new remote, ssh auth url _(**hostname** is the name you set to the host in the ssh config file)_
 
  ```
 $ git remote set-url origin 'git@hostname:githubPersonal/repository.git'
 ```
 
-_githubPersonal/repository.git is the repository .git remote_
+ _githubPersonal/repository.git is the repository .git remote_
 
-12. Now you are ready to push
+11. Now you are ready to push
 
  ```
 $ git push origin master
