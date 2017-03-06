@@ -63,7 +63,7 @@ $ ssh-add -l
  ```
 $ ssh -T newSSHKey
 ```
-  _"Hi githubPersonal! You've successfully authenticated, but GitHub does not provide shell access."_
+  _"Hi **githubUsername**! You've successfully authenticated, but GitHub does not provide shell access."_
   
 11. Add to the project the new remote (ssh auth url)
 
