@@ -35,7 +35,7 @@ $ nano config
  add the ssh key info:
 
  ```
-Host personal
+Host hostname
    HostName github.com   
    User git
    IdentityFile ~/.ssh/id_rsa_newSSHKey
@@ -59,17 +59,19 @@ $ ssh-add id_rsa_newSSHKey
 $ ssh-add -l
 ```
 
-10. Test to make sure Github recognizes the keys
+10. Test to make sure Github recognizes the keys _(**hostname** is the name you set to the host in the ssh config file)_
  ```
-$ ssh -T newSSHKey
+$ ssh -T hostname
 ```
   _"Hi **githubUsername**! You've successfully authenticated, but GitHub does not provide shell access."_
   
-11. Add to the project the new remote (ssh auth url)
+11. Add to the project the new remote, ssh auth url _(**hostname** is the name you set to the host in the ssh config file)_
 
  ```
-$ git remote set-url origin 'git@newSSHKey:githubPersonal/repository.git'
+$ git remote set-url origin 'git@hostname:githubPersonal/repository.git'
 ```
+
+_githubPersonal/repository.git is the repository .git remote_
 
 12. Now you are ready to push
 
