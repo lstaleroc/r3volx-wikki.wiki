@@ -11,15 +11,14 @@ _(run in mysql $path)_
 $ sudo ./mysqld_safe --skip-grant-tables &
 ```
 
-3. Connect to Mysql
- _(run in mysql $path)_
+3. Connect to Mysql _(run in mysql $path, in another terminal session)_
  ```
 $ ./mysql -uroot
 ```
 
 4. Set a new Mysql **root** password
 
-**Mysql version < 5.7**
+ **Mysql version < 5.7**
 
  ```
  mysql> use mysql;
