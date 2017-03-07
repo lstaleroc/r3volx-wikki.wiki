@@ -51,6 +51,7 @@ $ git push origin --delete branch_to_delete
 
  ```
 $ git branch -m <newname>
+```
 
 10. Merge a branch
 
