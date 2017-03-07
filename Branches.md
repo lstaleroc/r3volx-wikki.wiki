@@ -47,14 +47,19 @@ $ git branch -d branch_to_delete
 $ git push origin --delete branch_to_delete
 ```
 
-9. Merge a branch
+9.Rename current local branch
+
+ ```
+$ git branch -m <newname>
+
+10. Merge a branch
 
  ```
 $ git merge branch_to_merge
 ```
  _This will merge **branch_to_merge** into the current branch._
 
-10. Fetch a branch
+11. Fetch a branch
 
  ```
 $ git fetch
