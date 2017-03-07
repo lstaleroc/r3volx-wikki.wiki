@@ -47,7 +47,7 @@ $ git branch -d branch_to_delete
 $ git push origin --delete branch_to_delete
 ```
 
-9.Rename current local branch
+9. Rename current local branch
 
  ```
 $ git branch -m <newname>
