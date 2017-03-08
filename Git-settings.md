@@ -19,12 +19,12 @@ $ git config user.email
  **Set username:**
 
  ```
-$ git config user.name “username”
+$ git config user.name new_user_name
 ```
 
   **Set email:**
  ```
-$ git config user.email "email@example.com"
+$ git config user.email new_email@domain.com
 ```
 
   **Adding _--global_ sets to the global config**
