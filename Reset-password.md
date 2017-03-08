@@ -51,5 +51,5 @@ $ sudo /usr/local/mysql/support-files/mysql.server start
 7. Log in to mysql 
 _(run in mysql $path)_
  ```
-$ mysql -u root -p
+$ ./mysql -u root -p
 ```
