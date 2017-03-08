@@ -31,7 +31,7 @@ $ ./mysql -uroot
 
  ```
  mysql> use mysql;
- mysql> update user set authentication_string=password('mynewpassword') where user='root';
+ mysql> UPDATE USER SET authentication_string=password('mynewpassword') WHERE user='root';
  mysql> flush privileges;
  mysql> quit
 ```
@@ -48,8 +48,14 @@ $ sudo /usr/local/mysql/support-files/mysql.server stop
 $ sudo /usr/local/mysql/support-files/mysql.server start
 ```
 
-7. Log in to mysql 
-_(run in mysql $path)_
+7. Log in to mysql _(run in mysql $path)_
+
  ```
 $ ./mysql -u root -p
 ```
+8. Finally, if is required "You must reset your password using ALTER USER statement before executing this statement."
+
+ ```
+mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass';
+```
+ 
