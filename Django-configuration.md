@@ -1,6 +1,6 @@
 ## Django configuration
 
-1. Install Django framework from the official site [official link](https://www.djangoproject.com/)
+1. **Install Django framework from the official site [official link](https://www.djangoproject.com/)**
 
  _Check Django version after installation_
 
@@ -8,7 +8,7 @@
 $ python -m django --version
 ```
 
-2. Create new Project
+2. **Create new Project**
 
  ```
 $ django-admin startproject “projectName”
@@ -54,7 +54,7 @@ $ python manage.py runserver
 
   Check http://localhost:8000/
 
-  _To change default port (8000)_
+  **_To change default port (8000)_**
 
  ```
 $ python manage.py runserver 9000
@@ -62,13 +62,13 @@ $ python manage.py runserver 9000
 
   Check http://localhost:9000/
 
-  **Run with specified settings**
+  **_Run with specified settings_**
 
  ```
   $ python manage.py runserver --settings=Project.settings.settings_file
 ```
 
-5. Migrations
+5. **Migrations**
 
   When the model is updated is necessary to tell django to update the model.
 
@@ -82,7 +82,7 @@ $ python manage.py makemigrations ‘appToUpdate’()
 $ python manage.py sqlmigrate polls ‘0001’
 ```
 
-6. Super User
+6. **Super User**
 
  ```
 $ python manage.py createsuperuser
@@ -90,13 +90,13 @@ $ python manage.py createsuperuser
 
  _Enter username, email and password_
 
-7. Update and install enviroment packages
+7. **Update and install enviroment packages**
 
  ```
 $ pip install -r requirements.txt
 ```
 
-8. Add all project dependencies to requirements.txt
+8. **Add all project dependencies to requirements.txt**
 
  ```
 $ pip freeze > requirements.txt
