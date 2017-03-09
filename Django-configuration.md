@@ -62,10 +62,10 @@ $ python manage.py runserver 9000
 
   Check http://localhost:9000/
 
-  Run with specified settings
+  **Run with specified settings**
 
  ```
-  $ python manage.py runserver --settings=Project.settings_file
+  $ python manage.py runserver --settings=Project.settings.settings_file
 ```
 
 5. Migrations
