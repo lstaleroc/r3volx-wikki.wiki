@@ -67,7 +67,7 @@ $ brew services restart postgresql
   6. Next, we will create a new database for our project and a new user to whom you will give access to the database
   
     ```
-  $ createdb taskbuster_db
+  $ CREATE DATABASE taskbuster_db
   (or $ sudo -u postgres createdb taskbuster_db)
   $ psql
   (or $ sudo -u postgres psql)
