@@ -46,6 +46,12 @@ $ source env/bin/activate
  $ python manage.py migrate
 ```
 
+ or
+
+ ```
+ $ python manage.py migrate --settings=Project.settings.settings_file
+```
+
 4. **Run application**
 
  ```
@@ -73,8 +79,15 @@ $ python manage.py runserver 9000
   When the model is updated is necessary to tell django to update the model.
 
  ```
-$ python manage.py makemigrations ‘appToUpdate’()
+$ python manage.py makemigrations appNameToUpdate
 ```
+
+ or
+
+ ```
+$ python manage.py makemigrations appNameToUpdate --settings=Project.settings.settings_file
+```
+
   It creates a number of migration file with an identifier
   **ie:** polls/migrations/0001_initial.py:
 
