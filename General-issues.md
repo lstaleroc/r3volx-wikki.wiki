@@ -20,9 +20,9 @@ $ pip install mysqlclient
 
 2. Postrgres
 
-**Issue**
+ **Issue**
 
-_When executing (in virtualenv):_
+ _When executing (in virtualenv):_
 
  _Error →     ld: library not found for -lssl
     clang: error: linker command failed with exit code 1 (use -v to see invocation)
