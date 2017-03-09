@@ -36,7 +36,7 @@ $ pip install mysqlclient
 $ pip3 install psycopg2
 ```
 
-If installation is ok:
+ If installation is ok:
 
  ```
 $ xcode-select --install
