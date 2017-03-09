@@ -22,7 +22,7 @@ $ source env/bin/activate
 (env) $ deactivate
 ```
 
-3. Configure DB connection
+3. **Configure DB connection**
 
   In the file _setting.py_
 
@@ -46,7 +46,7 @@ $ source env/bin/activate
  $ python manage.py migrate
 ```
 
-4. Run application
+4. **Run application**
 
  ```
 $ python manage.py runserver
