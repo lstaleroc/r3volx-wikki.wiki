@@ -59,5 +59,8 @@
 - [[Reset password]]
 - [[Mysql queries]]
 
+## Postgres
+- [[Postgres queries]]
+
 ## Node.js - NPM
 - [[Instalación]]
