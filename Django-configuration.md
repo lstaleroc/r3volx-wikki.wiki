@@ -79,13 +79,13 @@ $ python manage.py runserver 9000
   When the model is updated is necessary to tell django to update the model.
 
  ```
-$ python manage.py makemigrations appNameToUpdate
+$ python manage.py makemigrations appName
 ```
 
  or
 
  ```
-$ python manage.py makemigrations appNameToUpdate --settings=Project.settings.settings_file
+$ python manage.py makemigrations appName --settings=Project.settings.settings_file
 ```
 
   It creates a number of migration file with an identifier
