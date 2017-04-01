@@ -47,3 +47,17 @@ $ sudo rm -rf ~/.Trash/*
  ```
 $ source file
 ```
+
+9. Show logs
+
+ _Track changes log in terminal_
+
+ ```
+$ tail -f file
+```
+
+ _Show n last lines of log_
+
+ ```
+$ tail file -n numberLines
+```
