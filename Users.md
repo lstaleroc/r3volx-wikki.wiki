@@ -19,7 +19,7 @@ mysql> FLUSH PRIVILEGES;
 
 ```
 
- **Permissions:** _SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, GRANT, ALTER_ 
+ **Permissions:** _ALL PRIVILEGES, SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, GRANT, ALTER_ 
 
 3. Revoke permissions
  
