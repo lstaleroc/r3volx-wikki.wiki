@@ -29,3 +29,9 @@ mysql> SET FOREIGN_KEY_CHECKS=1;
  ```
 mysql> SHOW GRANTS FOR 'user'@'domain';
 ```
+
+6. Show all users
+
+ ```
+mysql> SELECT User FROM mysql.user;
+```
