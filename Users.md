@@ -8,3 +8,18 @@ $ mysql -u username -p
 
   _You will be asked to type the user password_
 
+1. Create users and grant permissions
+
+ ```
+mysql> CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
+
+mysql> GRANT [type of permission] ON [database name].[table name] TO '[username]'@'localhost';
+
+mysql> FLUSH PRIVILEGES;
+
+```
+1. Revoke permissions
+ 
+ ```
+mysql> REVOKE [type of permission] ON [database name].[table name] FROM '[username]'@'localhost';
+```
