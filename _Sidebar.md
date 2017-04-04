@@ -58,6 +58,7 @@
 - [[General Mysql]]
 - [[Reset password]]
 - [[Mysql queries]]
+- [[Users]]
 
 ## Postgres
 - [[Postgres queries]]
