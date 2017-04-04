@@ -24,3 +24,8 @@ mysql> SET FOREIGN_KEY_CHECKS=0;
 mysql> SET FOREIGN_KEY_CHECKS=1;
 ```
 
+5. Show grants for an user
+
+ ```
+mysql> SHOW GRANTS FOR 'user'@'domain';
+```
