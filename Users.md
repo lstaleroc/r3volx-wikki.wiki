@@ -18,6 +18,9 @@ mysql> GRANT [type of permission] ON [database name].[table name] TO '[username]
 mysql> FLUSH PRIVILEGES;
 
 ```
+
+ **Permissions:** SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, GRANT, ALTER. 
+
 3. Revoke permissions
  
  ```
