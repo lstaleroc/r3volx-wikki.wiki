@@ -20,6 +20,17 @@
 - [[Installing firefox]]
 - [[SSH connection]]
 
+## Frameworks
+### Django
+- [[Python configuration]]
+- [[Django configuration]]
+- [[General issues]]
+- [[Django - Postgres]]
+
+### Play Framework
+- [[Play configuration]]
+- [[Server configuration]]
+
 ## Git
 - [[Git settings]]
 - [[First App]]
@@ -27,17 +38,6 @@
 - [[GPG Authentication]]
 - [[Configure SSH keys]]
 - [[Remote]]
-
-## Frameworks
-### Play Framework
-- [[Play configuration]]
-- [[Server configuration]]
-
-### Django
-- [[Python configuration]]
-- [[Django configuration]]
-- [[General issues]]
-- [[Django - Postgres]]
 
 ## Heroku
 - [[Heroku settings]]
@@ -60,8 +60,8 @@
 - [[Mysql queries]]
 - [[Users]]
 
-## Postgres
-- [[Postgres queries]]
-
 ## Node.js - NPM
 - [[Instalación]]
+
+## Postgres
+- [[Postgres queries]]
