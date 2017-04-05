@@ -42,14 +42,14 @@ $ sudo yum install git-all
 $ git
 ```
 
-6. Ajustar script **copySources.sh**, para que se copien los archivos ocultos, entre ellos el _.bowerrc_
+6. Ajustar script **copy.sh**(copiar fuentes), para que se copien los archivos ocultos, entre ellos el _.bowerrc_
 
  ```
 sudo cp -R /esbdata/sources/ICP/* /esbdata/deploy/ICP
 sudo cp /esbdata/sources/ICP/.bowerrc /esbdata/deploy/ICP
 ```
 
-7. Ajustar script **startICP.sh**, para que bower descargue y copie las dependencias necesarias.
+7. Ajustar script **start.sh** (inicio servicio app), para que bower descargue y copie las dependencias necesarias.
 
  ```bash
 # Agregar luego de la linea cd /esbdata/deploy/ICP/
