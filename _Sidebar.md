@@ -60,7 +60,7 @@
 - [[Mysql queries]]
 - [[Users]]
 
-## Postgres
+## Postgres
 - [[Postgres queries]]
 
 ## Node.js - NPM
