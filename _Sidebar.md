@@ -65,3 +65,6 @@
 
 ## Postgres
 - [[Postgres queries]]
+
+## HTTPS - SSL
+- [[Root certificate]]
