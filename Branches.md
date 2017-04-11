@@ -67,3 +67,9 @@ $ git fetch
 ```
 
  _This will update the local repository with the new branches created in the remote_
+
+12. Assume unchanged file
+
+ ```
+$ git update-index --assume-unchanged path/file
+```
