@@ -20,6 +20,9 @@
 - [[Installing firefox]]
 - [[SSH connection]]
 
+## Editors
+- [[Emacs]]
+
 ## Frameworks
 ### Django
 - [[Python configuration]]
