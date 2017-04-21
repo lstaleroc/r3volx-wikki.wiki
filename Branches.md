@@ -71,5 +71,5 @@ $ git fetch
 12. Assume unchanged file
 
  ```
-$ git update-index --assume-unchanged path/file
+$ git update-index --assume-unchanged pathUnderRootFolder/file
 ```
