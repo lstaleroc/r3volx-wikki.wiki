@@ -11,9 +11,6 @@
 - [[DataTables]]
 - [[DatePicker]]
 
-## DataTables
-- [[Issues]]
-
 ## EC2
 - [[Instalación y configuración EC2]]
 - [[Access key]]
