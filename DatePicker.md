@@ -16,4 +16,4 @@
    padding: 0;
  }
 ```
-__z-index property__
+_z-index property_
