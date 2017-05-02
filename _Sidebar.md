@@ -8,8 +8,8 @@
 - [[Instalación y configuración]]
 - [[Instalación, configuración ambiente local y descarga de dependencias]]
 ## Css
-- DataTables
-- DatePicker
+- [[DataTables]]
+- [[DatePicker]]
 
 ## DataTables
 - [[Issues]]
