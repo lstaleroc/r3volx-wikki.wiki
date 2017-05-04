@@ -70,4 +70,5 @@
 - [[Postgres queries]]
 
 ## HTTPS - SSL
+- [[Configuration]]
 - [[Root certificate]]
