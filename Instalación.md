@@ -9,7 +9,7 @@
 $ node -v
 $ npm -v
 ```
-1. Instalar la ultima versión de NPM.
+3. Instalar la ultima versión de NPM.
 
  ```
 $ npm install npm@latest -g
