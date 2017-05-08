@@ -1,4 +1,4 @@
-1. Es necesario instalar **_git_** ya que este es el protocolo que **bower** utilizar con algunas dependecias
+1. Es necesario instalar **_git_** ya que este es el protocolo que **bower** utilizar con algunas dependencias
 
  ### Mac
 
