@@ -14,4 +14,4 @@
         }],
 ```
 
-The _targets_ value is the min column number datatables will support. Keep in mind that value 4 == 5 rows.
+The _targets_ value is the min column number datatables will support. Keep in mind that value 4 == 5 min rows.
