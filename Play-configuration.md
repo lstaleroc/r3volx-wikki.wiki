@@ -1,4 +1,4 @@
-## Play framework installation
+## Play framework installation (Deprecated activator --> see SBT)
 
 1. Download play framework - activator
 
