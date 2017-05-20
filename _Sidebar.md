@@ -31,6 +31,7 @@
 - [[Django - Postgres]]
 
 ### Play Framework
+- [[SBT]]
 - [[Play configuration]]
 - [[Server configuration]]
 
