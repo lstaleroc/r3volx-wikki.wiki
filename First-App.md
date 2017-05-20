@@ -35,3 +35,12 @@ $ git pull origin master
  ```
 $ git push origin master
 ```
+##  Create repository from command line
+ ```
+$ echo "# asdasdasasd" >> README.md
+$ git init
+$ git add README.md
+$ git commit -m "first commit"
+$ git remote add origin git@github.com:lstaleroc/repo-name.git
+$ git push -u origin master
+```
