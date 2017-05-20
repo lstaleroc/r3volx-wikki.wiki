@@ -1,4 +1,4 @@
-## Play framework installation (Deprecated activator --> see SBT)
+## Play framework installation (Deprecated activator --> see [SBT](https://github.com/lstaleroc/r3volx-wikki/wiki/SBT#sbt))
 
 1. Download play framework - activator
 
