@@ -3,7 +3,7 @@
 1. Create new App
 
  ```
-$ heroku create
+$ heroku create appName
 ```
 
 2. Show apps info
