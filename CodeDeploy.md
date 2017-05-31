@@ -13,6 +13,5 @@ $ sudo vim /etc/environment
 2. In the hook Script source the _**/etc/environment_ ** file.
  
  ```
-$ source 
-/etc/environment
+$ source /etc/environment
 ```
