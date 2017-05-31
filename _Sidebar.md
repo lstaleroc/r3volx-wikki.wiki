@@ -1,6 +1,14 @@
 ## Algorithms
 - [[Big-O notation]]
 
+## AWS
+- [[Instalación y configuración EC2]]
+- [[Access key]]
+- [[Installing epll-release]]
+- [[Installing firefox]]
+- [[SSH connection]]
+- [[CodeDeploy]]
+
 ## Bash
 - [[Bash commands]]
 
@@ -10,15 +18,6 @@
 ## Css
 - [[DataTables]]
 - [[DatePicker]]
-
-## EC2
-- [[Instalación y configuración EC2]]
-- [[Access key]]
-
-## EC2 - Selenium
-- [[Installing epll-release]]
-- [[Installing firefox]]
-- [[SSH connection]]
 
 ## Editors
 - [[Emacs]]
