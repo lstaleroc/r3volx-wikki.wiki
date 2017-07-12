@@ -61,3 +61,7 @@ $ tail -f file
  ```
 $ tail file -n numberLines
 ```
+10. Add no timeout to ssh connection
+
+ ```
+$ ssh -o ServerAliveInterval=30 -i key.pem user@endpoint
