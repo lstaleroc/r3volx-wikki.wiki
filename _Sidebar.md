@@ -41,6 +41,7 @@
 - [[GPG Authentication]]
 - [[Configure SSH keys]]
 - [[Remote]]
+- [[Issues]]
 
 ## Heroku
 - [[Heroku settings]]
