@@ -26,7 +26,7 @@ $ pbcopy < ~/.ssh/id_rsa_newSSHKey.pub
   3. Paste your key into the “Key” field and add a relevant title.
   4. Click “Add key” then enter your Github password to confirm.   
 
-5. Edit config file in ~/.ssh/ *Only in mac OS*
+5. Edit config file in ~/.ssh/ **Only in mac OS**
 
  ```
 $ nano config
