@@ -65,7 +65,7 @@
 - [[Users]]
 
 ## Nginx
-- [[Issues]]
+- [[Nginx issues]]
 
 ## Node.js - NPM
 - [[Instalación]]
