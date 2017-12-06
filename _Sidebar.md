@@ -64,6 +64,9 @@
 - [[Mysql queries]]
 - [[Users]]
 
+## Nginx
+- [[Issues]]
+
 ## Node.js - NPM
 - [[Instalación]]
 
