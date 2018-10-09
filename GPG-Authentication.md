@@ -31,3 +31,16 @@ $ git config user.signingkey 6AB3587A
 **Adding _--global_ sets to the global config**
 
 For more details refer to [stackoverflow](http://stackoverflow.com/questions/12061645/generating-a-gpg-key-for-git-tagging)
+
+## Common issues
+
+### Issue
+gpg: signing failed: Inappropriate ioctl for device
+
+### Solution
+```
+export GPG_TTY=$(tty)
+```
+
+
+
